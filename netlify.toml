@@ -7,3 +7,8 @@
   publish = "dist"
   command = "npm run build"
   functions = "netlify/functions"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://xumm.app; connect-src 'self' https://xumm.app wss://xumm.app wss://xrplcluster.com https://formspree.io; img-src 'self' data: https:; style-src 'self' 'unsafe-inline';"
