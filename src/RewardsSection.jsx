@@ -130,7 +130,10 @@ const RewardsSection = ({ score, walletAddress, setWalletAddress, userToken, onC
                     Memos: [
                         {
                             Memo: {
-                                MemoData: Buffer.from(`CLAIM:${pendingRewards}`).toString('hex'),
+                                MemoData: Array.from(new TextEncoder().encode(`CLAIM:${pendingRewards}`))
+                                    .map(b => b.toString(16).padStart(2, '0'))
+                                    .join('')
+                                    .toUpperCase(),
                             },
                         },
                     ],
