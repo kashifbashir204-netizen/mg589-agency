@@ -1335,6 +1335,20 @@ const Features = () => {
     return (
         <div id="services" className="py-32 relative z-10">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="mb-24 max-w-5xl mx-auto">
+                    <div className="relative aspect-video rounded-2xl overflow-hidden border border-white/10 shadow-[0_0_50px_rgba(6,182,212,0.15)] group">
+                        <div className="absolute inset-0 bg-gradient-to-tr from-cyan-500/10 to-purple-500/10 pointer-events-none z-10" />
+                        <iframe
+                            className="w-full h-full relative z-0"
+                            src="https://www.youtube.com/embed/PcgJmh4CF9I?si=42rmapopIshNsAQ5"
+                            title="MG589 Ecosystem"
+                            frameBorder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowFullScreen
+                        ></iframe>
+                    </div>
+                </div>
+
                 <div className="text-center mb-20">
                     <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">The <span className="text-gradient-accent">Ecosystem</span></h2>
                 </div>
